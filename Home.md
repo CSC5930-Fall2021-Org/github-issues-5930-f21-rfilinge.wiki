@@ -11,4 +11,4 @@ It took me about two hours to realize that the reason my output text file was no
 It took me another 2 hours to realize that the 4th issue was printing out on separate lines due to a /r/n sequence in the description of the issue. I removed this and replaced it with (next line) as the instructions say that each issue should only take up one line.
 Took me forever to figure out why I was getting a filenotfound error for the output text file when running at the command line so I switched to BufferedWriter
 d. What did you learn by doing this assignment?
-I learned how to use TDD, use PATs in order to call information from GitHub, how to modify that information once called, and how to run it from the command line passing a PAT as an argument
+I learned how to perform TDD, how GitHub issues work, how to edit GitHub issues from Postman, use PATs in order to call information from GitHub, how to modify that information once called, and how to run it from the command line passing a PAT as an argument
