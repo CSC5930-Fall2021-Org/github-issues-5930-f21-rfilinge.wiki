@@ -17,3 +17,6 @@ Failed as "Build step 'Execute shell' marked build as failures"
 Some builds are probably run less frequently because they are worked on/used less often.
 
 
+In this lab I learned how to connect Jenkins to a GitHub repository and how to use it to construct builds. I also learned how to use the different features of Jenkins, such as viewing builds and determining  how they are organized and why they may have failed. As my extension of HW5, I added polling to my sample repo, constructing builds every 2 minutes. I later changed this to every 20 minutes, as every 2 minutes is excessive. 
+
+
